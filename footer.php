@@ -16,7 +16,7 @@
 </head>
 <body>
   <div id="footer" >
-  <b><center>RIYA & ROSHAN © 2026<br>
+  <b><center>LIVE IMPACT COUNTER © 2026<br>
   Blood Bank & Donation Management
   <br>
   ALL RIGHTS RESERVED.
