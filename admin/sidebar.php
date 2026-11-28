@@ -82,3 +82,4 @@ border-radius:10px;
   <a href="update_contact.php"   <?php if($active=='contact') echo "class='act'"; ?>><span class="glyphicon glyphicon-edit"></span>&nbsp&nbspUpdate Contact Info</a>
 
 </div>
+

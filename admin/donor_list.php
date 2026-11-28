@@ -22,7 +22,7 @@
       font-weight: 600;
       text-transform: uppercase;
       padding: 3px 7px;
-      color: #fff;
+      color: #913737cc;
       text-decoration: none;
       border-radius: 3px;
       align:center

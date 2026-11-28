@@ -140,3 +140,5 @@ bkLib.onDomLoaded(function() {
         new nicEditor({buttonList : ['fontSize','fontFamily','bold','italic','underline','strikeThrough','ul','forecolor','bgcolor','link','unlink']}).panelInstance('area4');
 
   });
+
+  
