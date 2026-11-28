@@ -35,7 +35,7 @@ The Blood Bank Donation System can be easily deployed using cloud services such 
    Open any browser and type http://localhost/BDMS/admin/login.php to open Admin Login Panel.
    
    Enter Below Credentials to login to the Admin Panel.<br>
-   <b> Username = </b> Manjiri <br>
+   <b> Username = </b> Riya & Roshan <br>
    <b>Password = </b> 123
    
 # If you like my project hit the star 🌟 button
@@ -86,3 +86,14 @@ The Blood Bank Donation System can be easily deployed using cloud services such 
    
    
    
+## Admin Panel
+
+Open `http://localhost/BDMS/admin/login.php` in your browser and log in using either admin account:
+
+- **Admin 1:** Username `Riya@1234` | Password `1234`
+- **Admin 2:** Username `Roshan1234` | Password `1234`
+
+## Developed By
+
+- **Riya**
+- **Roshan**
